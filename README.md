@@ -15,7 +15,7 @@ I work on uncertainty quantification, finite-sample guarantees and risk control,
   [arXiv](https://arxiv.org/abs/2610.30562) · [BEagent](https://be.statrust.ai/), developed in collaboration with Eli Lilly
 - **Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks** (under review)<br>
   [arXiv](https://arxiv.org/abs/2609.33180)
-- **MitoWorld: A Stochastic World Model of the Single-Cell Cycle under Genetic Perturbation**<br>
+- **MitoWorld: A Stochastic World Model of the Single-Cell Cycle under Genetic Perturbation** (under review)<br>
   [arXiv](https://arxiv.org/abs/2611.23953)
 - **Generalized Heterogeneous Functional Model with Applications to Large-scale Mobile Health Data** (under revision)<br>
   [arXiv](https://arxiv.org/abs/2601.10994) · [code](https://github.com/xiaojing777/GHFM)
