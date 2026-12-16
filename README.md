@@ -1,4 +1,4 @@
-## Xiaojing Su
+## Xiaojing Sun
 
 Ph.D. candidate in Statistics at **Purdue University**, advised by [Prof. Fei Xue](https://feixue-stat.github.io/) and [Prof. Jianxi Su](https://www.terry.uga.edu/directory/jianxi-su/).
 I work on uncertainty quantification, finite-sample guarantees and risk control, and bring these ideas to frontier AI to make AI systems reliable and safe.
